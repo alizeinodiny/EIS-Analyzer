@@ -1,0 +1,7 @@
+numpy>=1.21
+scipy>=1.7
+matplotlib>=3.5
+# report export formats (optional but recommended)
+python-docx>=0.8.11
+openpyxl>=3.0
+reportlab>=3.6
